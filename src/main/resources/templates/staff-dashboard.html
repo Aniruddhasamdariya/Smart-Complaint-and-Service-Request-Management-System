@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+<head>
+    <meta charset="UTF-8">
+    <title>Staff Dashboard</title>
+    <style>
+        body { font-family: Arial, sans-serif; background: #f2f2f2; }
+        .card {
+            width: 400px;
+            margin: 80px auto;
+            background: #fff;
+            padding: 25px;
+            border-radius: 10px;
+            box-shadow: 0 0 10px #ccc;
+            text-align: center;
+        }
+        .btn {
+            display: block;
+            background: #17a2b8;
+            color: white;
+            padding: 10px;
+            margin: 10px 0;
+            text-decoration: none;
+            border-radius: 5px;
+        }
+        .btn:hover { background: #117a8b; }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <h2 th:text="'Welcome, ' + ${user.name}"></h2>
+
+    <a class="btn" th:href="@{/complaints/assigned}">View Assigned Complaints</a>
+    <a class="btn" th:href="@{/logout}">Logout</a>
+</div>
+
+</body>
+</html>
+
